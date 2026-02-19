@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://mav8ublb8vdk"]
+
+[ext_resource type="PackedScene" uid="uid://dhsgygyjemaqy" path="res://environment/floor.tscn" id="1_8a1ph"]
+[ext_resource type="PackedScene" uid="uid://d1q3601gw7yhb" path="res://player/player.tscn" id="2_wjl7u"]
+[ext_resource type="PackedScene" uid="uid://c0uouicmxcq86" path="res://fondo/fondo.tscn" id="3_wjl7u"]
+[ext_resource type="PackedScene" uid="uid://y40is7kun36h" path="res://coleccionable/coleccionable.tscn" id="4_7uceq"]
+[ext_resource type="PackedScene" uid="uid://cg2k80crx1kff" path="res://ene_dyn/ene_dyn_zombie.tscn" id="5_ehb6n"]
+[ext_resource type="PackedScene" uid="uid://dqeko5vs88edj" path="res://ene_static/cactus.tscn" id="6_vh8kr"]
+
+[node name="environment" type="Node2D" unique_id=1481290504]
+
+[node name="Player" parent="." unique_id=1714911220 instance=ExtResource("2_wjl7u")]
+position = Vector2(40, 576)
+scale = Vector2(0.25, 0.25)
+
+[node name="floor" parent="." unique_id=788843078 instance=ExtResource("1_8a1ph")]
+position = Vector2(0, 500)
+scale = Vector2(2, 2)
+
+[node name="fondo" parent="." unique_id=971328520 instance=ExtResource("3_wjl7u")]
+
+[node name="monedas" type="Node2D" parent="." unique_id=763578380]
+
+[node name="moneda1" parent="monedas" unique_id=106095585 instance=ExtResource("4_7uceq")]
+position = Vector2(2976, 64)
+
+[node name="moneda2" parent="monedas" unique_id=168562537 instance=ExtResource("4_7uceq")]
+position = Vector2(832, 400)
+
+[node name="moneda3" parent="monedas" unique_id=2116163000 instance=ExtResource("4_7uceq")]
+position = Vector2(3064, 496)
+
+[node name="enemigos" type="Node2D" parent="." unique_id=1370317876]
+
+[node name="ene_dyn_zombie" parent="enemigos" unique_id=206721381 instance=ExtResource("5_ehb6n")]
+position = Vector2(1264, 576)
+scale = Vector2(0.25, 0.25)
+
+[node name="cactus" parent="enemigos" unique_id=378407214 instance=ExtResource("6_vh8kr")]
+position = Vector2(1520, 584)
+scale = Vector2(0.3, 0.2)
+
+[node name="ene_dyn_zombie2" parent="enemigos" unique_id=2078659628 instance=ExtResource("5_ehb6n")]
+position = Vector2(2592, 576)
+scale = Vector2(0.25, 0.25)
+
+[node name="cactus2" parent="enemigos" unique_id=833196171 instance=ExtResource("6_vh8kr")]
+position = Vector2(824, 568)
+scale = Vector2(0.25, 0.25)
